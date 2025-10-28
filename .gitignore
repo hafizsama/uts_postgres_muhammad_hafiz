@@ -1,0 +1,11 @@
+@"
+.vscode/
+.DS_Store
+*.log
+init-scripts/*.sql
+data/
+pgadmin_data/
+.env
+"@ > .gitignore
+
+Write-Host ".gitignore created"
